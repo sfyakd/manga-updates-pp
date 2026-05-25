@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Manga Updates App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --ink: #1a1410;
+        --paper: #f5f0e8;
+        --accent: #c0392b;
+        --muted: #7a6f63;
+        --rule: #d4c9b8;
+        --mono: "DM Mono", monospace;
+        --serif: "Noto Serif", Georgia, serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--serif);
+        font-size: 17px;
+        line-height: 1.8;
+        min-height: 100vh;
+      }
+
+      /* Grain texture overlay */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 0;
+        opacity: 0.5;
+      }
+
+      .wrap {
+        position: relative;
+        z-index: 1;
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 80px 40px 120px;
+      }
+
+      /* Header */
+      header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 32px;
+        margin-bottom: 56px;
+      }
+
+      .label {
+        font-family: var(--mono);
+        font-size: 11px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 12px;
+        display: block;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+        margin-bottom: 16px;
+      }
+
+      .meta {
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--muted);
+        letter-spacing: 0.05em;
+      }
+
+      .disclaimer {
+        background: #fff8f0;
+        border-left: 3px solid var(--accent);
+        padding: 18px 22px;
+        margin: 40px 0;
+        font-size: 14px;
+        color: var(--muted);
+        font-style: italic;
+        line-height: 1.7;
+      }
+
+      /* Sections */
+      section {
+        margin-bottom: 52px;
+        animation: fadeUp 0.5s ease both;
+      }
+
+      section:nth-child(2) {
+        animation-delay: 0.05s;
+      }
+      section:nth-child(3) {
+        animation-delay: 0.1s;
+      }
+      section:nth-child(4) {
+        animation-delay: 0.15s;
+      }
+      section:nth-child(5) {
+        animation-delay: 0.2s;
+      }
+      section:nth-child(6) {
+        animation-delay: 0.25s;
+      }
+      section:nth-child(7) {
+        animation-delay: 0.3s;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      h2 {
+        font-size: 1.05rem;
+        font-family: var(--mono);
+        font-weight: 500;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 14px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      h2::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--rule);
+      }
+
+      p {
+        margin-bottom: 14px;
+        color: #2e2820;
+      }
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 14px 0;
+      }
+
+      ul li {
+        padding: 6px 0 6px 22px;
+        position: relative;
+        color: #2e2820;
+      }
+
+      ul li::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: 80px;
+        padding-top: 28px;
+        border-top: 1px solid var(--rule);
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--muted);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap {
+          padding: 48px 24px 80px;
+        }
+        footer {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <span class="label">Legal Document</span>
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          Manga Updates App &nbsp;·&nbsp; Effective date:
+          <span id="date"></span>
+        </p>
+      </header>
+
+      <div class="disclaimer">
+        This app is an unofficial, free, third-party client for the website
+        <a href="https://www.mangaupdates.com" target="_blank" rel="noopener"
+          >mangaupdates.com</a
+        >. It is not affiliated with, endorsed by, or related to the
+        MangaUpdates team in any way. All manga data, titles, and content are
+        property of their respective owners.
+      </div>
+
+      <section>
+        <h2>Overview</h2>
+        <p>
+          This Privacy Policy describes how the Manga Updates App ("the App",
+          "we", "our") handles your information. We are committed to being
+          transparent: this app is a simple client that communicates directly
+          with the MangaUpdates API on your behalf. We do not operate any
+          servers of our own.
+        </p>
+      </section>
+
+      <section>
+        <h2>Information We Collect</h2>
+        <p>The App collects and stores the following on your device only:</p>
+        <ul>
+          <li>
+            Your MangaUpdates <strong>username and password</strong>, used
+            solely to authenticate with the MangaUpdates API at login.
+          </li>
+          <li>
+            A <strong>session token</strong> returned by the MangaUpdates API
+            after successful login, stored securely on your device using the
+            platform's secure storage (Android Keystore / iOS Keychain).
+          </li>
+        </ul>
+        <p>
+          Your credentials are never stored in plain text and are never sent to
+          any server other than the official MangaUpdates API
+          (<code>api.mangaupdates.com</code>).
+        </p>
+      </section>
+
+      <section>
+        <h2>How We Use Your Information</h2>
+        <ul>
+          <li>To log you into your existing MangaUpdates account.</li>
+          <li>
+            To keep you logged in between sessions via your session token.
+          </li>
+          <li>
+            To fetch your reading lists, manga data, and profile from the
+            MangaUpdates API.
+          </li>
+        </ul>
+        <p>
+          We do not use your information for advertising, analytics, or any
+          other purpose.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data Sharing</h2>
+        <p>
+          We do not share, sell, rent, or trade your personal information with
+          any third party. The only external service your data is sent to is the
+          official MangaUpdates API, which is governed by
+          <a
+            href="https://www.mangaupdates.com/site/aboutus"
+            target="_blank"
+            rel="noopener"
+            >MangaUpdates' own Privacy Policy</a
+          >.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data Storage &amp; Security</h2>
+        <p>
+          All sensitive data (session tokens) is stored exclusively on your
+          device using platform-native secure storage mechanisms — Android
+          Keystore on Android and the iOS Keychain on Apple devices. This data
+          never leaves your device except as part of authenticated requests to
+          the MangaUpdates API.
+        </p>
+        <p>
+          We do not maintain any databases, cloud services, or backend
+          infrastructure.
+        </p>
+      </section>
+
+      <section>
+        <h2>Your Rights &amp; Control</h2>
+        <p>You are in full control of your data at all times:</p>
+        <ul>
+          <li>
+            You can <strong>log out</strong> at any time from the Settings page,
+            which clears your session token from the device.
+          </li>
+          <li>
+            You can <strong>uninstall</strong> the app to remove all locally
+            stored data.
+          </li>
+          <li>
+            Account management (deletion, data export) is handled directly by
+            MangaUpdates at
+            <a
+              href="https://www.mangaupdates.com"
+              target="_blank"
+              rel="noopener"
+              >mangaupdates.com</a
+            >.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will
+          be reflected with a new effective date at the top of this page.
+          Continued use of the App after changes constitutes acceptance of the
+          updated policy.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          If you have any questions or concerns about this Privacy Policy or the
+          App, you can contact us at
+          <a href="mailto:saf.who.dev@gmail.com">saf.who.dev@gmail.com</a>.
+        </p>
+      </section>
+
+      <footer>
+        <span>Manga Updates App — Unofficial Client</span>
+        <span>Not affiliated with MangaUpdates.com</span>
+      </footer>
+    </div>
+
+    <script>
+      const d = new Date();
+      const months = [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+      ];
+      document.getElementById("date").textContent =
+        `${months[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
+    </script>
+  </body>
+</html>
